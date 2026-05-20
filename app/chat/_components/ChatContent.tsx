@@ -86,7 +86,7 @@ const ChatContent = () => {
   };
 
   return (
-    <div className="min-h-screen flex justify-center items-center ">
+    <div className="h-screen flex justify-center items-center ">
       {/* Users Sidebar */}
       <div
         className={`${show ? "translate-x-0" : "-translate-x-full"} translation-all duration-150 ease-in-out absolute md:static top-0 left-0 z-10 bg-black w-full border p-4 rounded space-y-4 h-screen`}
@@ -134,7 +134,11 @@ const ChatContent = () => {
             <X size={18} />
           </Link>
         </div>
-        <div className="flex-1 flex flex-col">
+        <div
+          className="flex-1 h-[calc(100vh-104px)] flex flex-col scrollbar scrollbar-thin
+  scrollbar-thumb-slate-500
+  scrollbar-track-transparent"
+        >
           <div className="py-4 px-2 overflow-y-auto flex flex-col gap-1 flex-1">
             {messages.map((message, index) => (
               <div key={index} className="flex flex-col mx-2 mb-2">

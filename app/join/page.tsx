@@ -42,12 +42,17 @@ const JoinPage = () => {
           />
           <button
             type="submit"
-            className="hover:bg-white/80 hover:text-black outline px-8 py-2 rounded font-semibold active:scale-98 transition-all duration-200"
+            className="hover:bg-white/80 hover:text-black outline px-8 py-2 rounded font-semibold active:scale-98 transition-all duration-200 cursor-pointer"
           >
             Join
           </button>
         </form>
-
+<div className="text-center space-y-2"><p>Rooms You can join:</p>
+<div className="flex flex-col gap-2">
+  <button onClick={()=>setRoom("Public")} className="hover:bg-white/80 hover:text-black outline px-8 py-2 rounded font-semibold active:scale-98 transition-all duration-200 cursor-pointer">Public</button>
+  <button onClick={()=>setRoom("Private")} className="hover:bg-white/80 hover:text-black outline px-8 py-2 rounded font-semibold active:scale-98 transition-all duration-200 cursor-pointer">Private</button>
+</div>
+</div>
         {/* How to use button with icon */}
         <button
           onClick={() => setShowInstructions(!showInstructions)}
